@@ -1,0 +1,21 @@
+﻿{
+  "name": "horizon-ai-news-radar",
+  "version": "1.0.0",
+  "description": "AI-powered news aggregator — fetches tech news, summarizes with DeepSeek, stores in Obsidian",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["news", "ai", "deepseek", "obsidian", "rss"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "rss-parser": "^3.13.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module"
+}
